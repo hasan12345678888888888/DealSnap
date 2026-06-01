@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DealSnap</string>
+    <!-- Web Client ID for Google Sign-In -->
+    <string name="default_web_client_id">825297329882-kb4nusqusvjc428mg8ejktla2hp9n8mt.apps.googleusercontent.com</string>
+    <string name="channel_id">deal_notifications</string>
+    <string name="channel_name">New Deal Alerts</string>
+</resources>

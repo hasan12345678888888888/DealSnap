@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "825297329882",
+    "project_id": "dealsnap-2ba41",
+    "storage_bucket": "dealsnap-2ba41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:825297329882:android:9be69690d5a61a00d20fe3",
+        "android_client_info": {
+          "package_name": "com.HasanRaza.dealsnap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "825297329882-p81g51vfgbpqmitq8gii0prilr3ag4ck.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.HasanRaza.dealsnap",
+            "certificate_hash": "f62b7b1b9f649f02bb2c73baa466b9b400df57c1"
+          }
+        },
+        {
+          "client_id": "825297329882-kb4nusqusvjc428mg8ejktla2hp9n8mt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5_PsiEU3nDiO-61FJTg6F0C5f4NS08R8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "825297329882-kb4nusqusvjc428mg8ejktla2hp9n8mt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:825297329882:android:731731ee6f0617f7d20fe3",
+        "android_client_info": {
+          "package_name": "com.Raza.dealfood"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "825297329882-kb4nusqusvjc428mg8ejktla2hp9n8mt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5_PsiEU3nDiO-61FJTg6F0C5f4NS08R8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "825297329882-kb4nusqusvjc428mg8ejktla2hp9n8mt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
